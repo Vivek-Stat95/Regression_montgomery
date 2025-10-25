@@ -1,0 +1,13 @@
+x1<-seq(0,10,length(50))
+x2<-seq(0,10,length(50))
+f<-function(x1,x2){50+10*x1+7*x2+5*x1*x2}
+y<-outer(x1,x2,f)
+
+persp(x1,x2,y,theta=30,phi=30)
+# Example: Plotting the plane z = x + y
+x <- seq(-10, 10, length.out = 30)
+y <- x
+f <- function(x, y) { x + y }
+z <- outer(x, y, f)
+persp(x, y, z, theta = 30, phi = 30, col = "lightblue",
+      main = "3D Plane: z = x + y")
